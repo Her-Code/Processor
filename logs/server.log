@@ -1,0 +1,692 @@
+2025-10-27 21:38:53,030 [INFO] New connection from ('127.0.0.1', 52362)
+2025-10-27 21:39:01,780 [DEBUG] ('127.0.0.1', 52362) | banana | STRING EXISTS | 0.202 ms
+2025-10-27 21:39:09,552 [DEBUG] ('127.0.0.1', 52362) | watermelon | STRING NOT FOUND | 0.217 ms
+2025-10-27 21:39:50,580 [INFO] Connection closed: ('127.0.0.1', 52362)
+2025-10-27 21:47:25,572 [INFO] New connection from ('127.0.0.1', 56956)
+2025-10-27 21:47:29,069 [DEBUG] ('127.0.0.1', 56956) | banana | STRING EXISTS | 0.170 ms
+2025-10-27 21:47:38,347 [INFO] Connection closed: ('127.0.0.1', 56956)
+2025-10-27 22:23:02,059 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 43794)
+2025-10-27 22:23:05,859 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 43794) | banana | STRING EXISTS | 0.283 ms
+2025-10-27 22:31:29,514 [INFO] [MainThread] Loaded 5 entries from data/sample.txt
+2025-10-27 22:31:56,038 [INFO] [MainThread] Loaded 5 entries from data/sample.txt
+2025-10-27 22:33:42,883 [INFO] [MainThread] Loaded 5 entries from data/sample.txt
+2025-10-27 22:33:42,883 [INFO] [MainThread] [LISTENING] Server running on 127.0.0.1:5000
+2025-10-27 22:33:57,716 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 47444)
+2025-10-27 22:34:02,544 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 47444) | banana | STRING EXISTS | 0.004 ms
+2025-10-27 22:37:09,482 [INFO] [Thread-2 (handle_client)] New connection from ('127.0.0.1', 43792)
+2025-10-27 22:37:13,777 [DEBUG] [Thread-2 (handle_client)] ('127.0.0.1', 43792) | apple | STRING EXISTS | 0.004 ms
+2025-10-27 22:37:51,914 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 47444) | orange | STRING NOT FOUND | 0.006 ms
+2025-10-27 22:37:54,922 [DEBUG] [Thread-2 (handle_client)] ('127.0.0.1', 43792) | cherry | STRING EXISTS | 0.004 ms
+2025-10-27 22:38:46,887 [INFO] [Thread-2 (handle_client)] Connection closed: ('127.0.0.1', 43792) (Duration: 97.4s)
+2025-10-27 22:38:51,857 [INFO] [Thread-1 (handle_client)] Connection closed: ('127.0.0.1', 47444) (Duration: 294.1s)
+2025-10-27 22:49:09,107 [INFO] [MainThread] Server shutting down...
+2025-10-27 22:50:18,845 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=data/sample.txt, reread_on_query=False
+2025-10-27 22:50:18,846 [INFO] [MainThread] Loaded 5 entries from data/sample.txt
+2025-10-27 22:50:18,846 [INFO] [MainThread] [LISTENING] Server running on 127.0.0.1:5000
+2025-10-27 22:51:12,263 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 60520)
+2025-10-27 22:51:17,756 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 60520) | banana | STRING EXISTS | 0.008 ms
+2025-10-27 22:51:21,481 [INFO] [Thread-1 (handle_client)] Connection closed: ('127.0.0.1', 60520)
+2025-10-27 22:52:01,446 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True
+2025-10-27 22:52:01,446 [INFO] [MainThread] Loaded 5 entries from ./data/sample.txt
+2025-10-27 22:52:01,447 [INFO] [MainThread] [LISTENING] Server running on 127.0.0.1:5000
+2025-10-27 22:52:23,158 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True
+2025-10-27 22:52:23,158 [INFO] [MainThread] Loaded 5 entries from ./data/sample.txt
+2025-10-27 22:52:23,158 [INFO] [MainThread] [LISTENING] Server running on 127.0.0.1:5000
+2025-10-27 22:52:57,728 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 33876)
+2025-10-27 22:53:00,679 [INFO] [Thread-1 (handle_client)] Loaded 5 entries from ./data/sample.txt
+2025-10-27 22:53:00,679 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 33876) | banana | STRING EXISTS | 0.370 ms
+2025-10-27 23:35:15,186 [INFO] [MainThread] === Starting TCP Server (Version 0.4) ===
+2025-10-27 23:35:15,187 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True
+2025-10-27 23:35:15,187 [INFO] [MainThread] Loaded 5 entries from ./data/sample.txt
+2025-10-27 23:35:15,188 [INFO] [MainThread] [LISTENING] Server running on 127.0.0.1:5000
+2025-10-27 23:36:01,398 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 51986)
+2025-10-27 23:36:04,823 [INFO] [Thread-1 (handle_client)] Loaded 5 entries from ./data/sample.txt
+2025-10-27 23:36:04,824 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 51986) | banana | STRING EXISTS | 0.003 ms
+2025-10-27 23:36:10,531 [INFO] [Thread-2 (handle_client)] New connection from ('127.0.0.1', 45508)
+2025-10-27 23:36:15,391 [INFO] [Thread-2 (handle_client)] Loaded 5 entries from ./data/sample.txt
+2025-10-27 23:36:15,392 [DEBUG] [Thread-2 (handle_client)] ('127.0.0.1', 45508) | apple | STRING EXISTS | 0.002 ms
+2025-10-27 23:37:12,200 [INFO] [WatcherThread] Loaded 5 entries from ./data/sample.txt
+2025-10-27 23:37:12,201 [INFO] [WatcherThread] [WATCHER] Detected change in ./data/sample.txt — reloaded dataset
+2025-10-27 23:37:18,201 [INFO] [WatcherThread] Loaded 6 entries from ./data/sample.txt
+2025-10-27 23:37:18,202 [INFO] [WatcherThread] [WATCHER] Detected change in ./data/sample.txt — reloaded dataset
+2025-10-27 23:37:21,202 [INFO] [WatcherThread] Loaded 7 entries from ./data/sample.txt
+2025-10-27 23:37:21,203 [INFO] [WatcherThread] [WATCHER] Detected change in ./data/sample.txt — reloaded dataset
+2025-10-27 23:38:48,379 [INFO] [Thread-1 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-27 23:38:48,379 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 51986) | orange | STRING EXISTS | 0.003 ms
+2025-10-27 23:38:57,156 [INFO] [Thread-2 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-27 23:38:57,158 [DEBUG] [Thread-2 (handle_client)] ('127.0.0.1', 45508) | watermelon | STRING EXISTS | 0.004 ms
+2025-10-27 23:39:52,189 [INFO] [MainThread] Shutdown signal received, closing server...
+2025-10-27 23:39:52,189 [INFO] [MainThread] Server terminated cleanly.
+2025-10-27 23:40:36,771 [INFO] [MainThread] === Starting TCP Server (Version 0.4) ===
+2025-10-27 23:40:36,772 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True
+2025-10-27 23:40:36,772 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-27 23:40:44,891 [INFO] [MainThread] === Starting TCP Server (Version 0.4) ===
+2025-10-27 23:40:44,892 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True
+2025-10-27 23:40:44,892 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-27 23:41:25,117 [INFO] [MainThread] === Starting TCP Server (Version 0.4) ===
+2025-10-27 23:41:25,118 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True
+2025-10-27 23:41:25,118 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-27 23:41:25,119 [INFO] [MainThread] [LISTENING] Server running on 127.0.0.1:5000
+2025-10-27 23:51:34,172 [INFO] [WatcherThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True
+2025-10-27 23:51:34,172 [INFO] [WatcherThread] [WATCHER] Detected change in config.ini — reloaded configuration
+2025-10-27 23:51:37,173 [INFO] [WatcherThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True
+2025-10-27 23:51:37,173 [INFO] [WatcherThread] [WATCHER] Detected change in config.ini — reloaded configuration
+2025-10-28 00:00:55,180 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 50732)
+2025-10-28 00:05:17,461 [INFO] [MainThread] Shutdown signal received, closing server...
+2025-10-28 00:05:17,461 [INFO] [MainThread] Server terminated cleanly.
+2025-10-28 00:05:27,990 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-10-28 00:05:27,991 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-28 00:05:27,991 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-28 00:05:27,992 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-10-28 00:05:28,004 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-10-28 00:05:50,252 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 33164)
+2025-10-28 00:05:50,253 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 33164)
+2025-10-28 00:05:55,277 [INFO] [Thread-1 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 00:05:55,278 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 33164) | banana | STRING EXISTS | 0.002 ms
+2025-10-28 00:08:58,009 [INFO] [WatcherThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-28 00:08:58,009 [INFO] [WatcherThread] [WATCHER] Detected change in config.ini — reloaded configuration
+2025-10-28 00:09:01,010 [INFO] [WatcherThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-28 00:09:01,011 [INFO] [WatcherThread] [WATCHER] Detected change in config.ini — reloaded configuration
+2025-10-28 00:09:18,024 [INFO] [Thread-1 (handle_client)] Connection closed: ('127.0.0.1', 33164)
+2025-10-28 00:10:20,468 [INFO] [MainThread] Shutdown signal received, closing server...
+2025-10-28 00:10:20,468 [INFO] [MainThread] Server terminated cleanly.
+2025-10-28 00:10:24,424 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-10-28 00:10:24,425 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-28 00:10:24,425 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-28 00:10:24,426 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-10-28 00:10:24,431 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-10-28 00:10:40,257 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 38892)
+2025-10-28 00:10:40,258 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 38892)
+2025-10-28 00:11:12,621 [INFO] [Thread-1 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 00:11:12,621 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 38892) | banana | STRING EXISTS | 0.002 ms
+2025-10-28 00:23:39,336 [INFO] [MainThread] Shutdown signal received, closing server...
+2025-10-28 00:23:39,336 [INFO] [MainThread] Server terminated cleanly.
+2025-10-28 00:23:43,085 [INFO] [Thread-1 (handle_client)] Connection closed: ('127.0.0.1', 38892)
+2025-10-28 00:32:54,940 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-10-28 00:32:54,941 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-28 00:32:54,942 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-28 00:32:54,942 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-10-28 00:32:54,952 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-10-28 00:36:11,492 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 46154)
+2025-10-28 00:36:11,493 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 46154)
+2025-10-28 00:36:17,739 [INFO] [Thread-1 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 00:36:17,739 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 46154) | banana | STRING EXISTS | 0.001 ms
+2025-10-28 00:43:24,264 [INFO] [Thread-1 (handle_client)] Connection closed: ('127.0.0.1', 46154)
+2025-10-28 00:43:27,985 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 56142)
+2025-10-28 00:43:27,986 [INFO] [Thread-2 (handle_client)] New connection from ('127.0.0.1', 56142)
+2025-10-28 00:43:32,832 [INFO] [Thread-2 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 00:43:32,833 [DEBUG] [Thread-2 (handle_client)] ('127.0.0.1', 56142) | hello | STRING NOT FOUND | 0.002 ms
+2025-10-28 00:43:39,247 [INFO] [Thread-2 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 00:43:39,247 [DEBUG] [Thread-2 (handle_client)] ('127.0.0.1', 56142) | banana | STRING EXISTS | 0.001 ms
+2025-10-28 00:44:34,632 [INFO] [Thread-2 (handle_client)] Connection closed: ('127.0.0.1', 56142)
+2025-10-28 00:47:32,837 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-10-28 00:47:32,838 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-28 00:47:32,838 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-28 00:47:32,839 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-10-28 00:47:32,847 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-10-28 00:48:20,928 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 37402)
+2025-10-28 00:48:20,929 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 37402)
+2025-10-28 00:48:33,642 [INFO] [Thread-1 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 00:48:33,642 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 37402) | banana | STRING EXISTS | 0.001 ms
+2025-10-28 00:52:22,931 [INFO] [Thread-1 (handle_client)] Connection closed: ('127.0.0.1', 37402)
+2025-10-28 02:45:38,499 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-10-28 02:45:38,500 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-28 02:45:38,501 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:45:38,501 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-10-28 02:45:38,507 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-10-28 02:45:53,513 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-10-28 02:45:53,514 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-28 02:45:53,514 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:45:53,515 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-10-28 02:45:53,520 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-10-28 02:47:01,339 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 36852)
+2025-10-28 02:47:01,340 [INFO] [Thread-1 (handle_client)] New connection from ('127.0.0.1', 36852)
+2025-10-28 02:47:23,298 [INFO] [Thread-1 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:47:23,299 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 36852) | banana | STRING EXISTS | 0.002 ms
+2025-10-28 02:48:29,072 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 39032)
+2025-10-28 02:48:29,072 [INFO] [Thread-2 (handle_client)] New connection from ('127.0.0.1', 39032)
+2025-10-28 02:48:32,692 [INFO] [Thread-2 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:48:32,693 [DEBUG] [Thread-2 (handle_client)] ('127.0.0.1', 39032) | hello | STRING NOT FOUND | 0.003 ms
+2025-10-28 02:53:42,104 [INFO] [Thread-1 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:53:42,105 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 36852) | for i in {1..5}; do | STRING NOT FOUND | 0.002 ms
+2025-10-28 02:53:42,106 [INFO] [Thread-1 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:53:42,106 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 36852) | python3 client_test.py $i & | STRING NOT FOUND | 0.001 ms
+2025-10-28 02:53:42,107 [INFO] [Thread-1 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:53:42,111 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 36852) | done | STRING NOT FOUND | 0.002 ms
+2025-10-28 02:53:42,112 [INFO] [Thread-1 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:53:42,112 [DEBUG] [Thread-1 (handle_client)] ('127.0.0.1', 36852) | wait | STRING NOT FOUND | 0.002 ms
+2025-10-28 02:57:23,544 [INFO] [Thread-1 (handle_client)] Connection closed: ('127.0.0.1', 36852)
+2025-10-28 02:59:25,633 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 57986)
+2025-10-28 02:59:25,633 [INFO] [Thread-3 (handle_client)] New connection from ('127.0.0.1', 57986)
+2025-10-28 02:59:25,634 [INFO] [Thread-3 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:59:25,634 [DEBUG] [Thread-3 (handle_client)] ('127.0.0.1', 57986) | Client 2861 message 0 | STRING NOT FOUND | 0.001 ms
+2025-10-28 02:59:27,098 [INFO] [Thread-3 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:59:27,098 [DEBUG] [Thread-3 (handle_client)] ('127.0.0.1', 57986) | Client 2861 message 1 | STRING NOT FOUND | 0.002 ms
+2025-10-28 02:59:28,988 [INFO] [Thread-3 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 02:59:28,988 [DEBUG] [Thread-3 (handle_client)] ('127.0.0.1', 57986) | Client 2861 message 2 | STRING NOT FOUND | 0.002 ms
+2025-10-28 02:59:30,194 [INFO] [Thread-3 (handle_client)] Connection closed: ('127.0.0.1', 57986)
+2025-10-28 03:23:18,083 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 55584)
+2025-10-28 03:23:18,084 [INFO] [Thread-4 (handle_client)] New connection from ('127.0.0.1', 55584)
+2025-10-28 03:23:18,084 [INFO] [Thread-4 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:23:18,084 [DEBUG] [Thread-4 (handle_client)] ('127.0.0.1', 55584) | mango | STRING EXISTS | 0.002 ms
+2025-10-28 03:23:19,262 [INFO] [Thread-4 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:23:19,262 [DEBUG] [Thread-4 (handle_client)] ('127.0.0.1', 55584) | cherry | STRING EXISTS | 0.003 ms
+2025-10-28 03:23:20,461 [INFO] [Thread-4 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:23:20,461 [DEBUG] [Thread-4 (handle_client)] ('127.0.0.1', 55584) | watermelon | STRING EXISTS | 0.004 ms
+2025-10-28 03:23:20,991 [INFO] [Thread-4 (handle_client)] Connection closed: ('127.0.0.1', 55584)
+2025-10-28 03:24:22,010 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 50962)
+2025-10-28 03:24:22,010 [INFO] [Thread-5 (handle_client)] New connection from ('127.0.0.1', 50962)
+2025-10-28 03:24:34,900 [INFO] [Thread-5 (handle_client)] Connection closed: ('127.0.0.1', 50962)
+2025-10-28 03:24:51,225 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 54870)
+2025-10-28 03:24:51,226 [INFO] [Thread-6 (handle_client)] New connection from ('127.0.0.1', 54870)
+2025-10-28 03:24:51,226 [INFO] [Thread-6 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:24:51,227 [DEBUG] [Thread-6 (handle_client)] ('127.0.0.1', 54870) | orange | STRING EXISTS | 0.002 ms
+2025-10-28 03:24:52,202 [INFO] [Thread-6 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:24:52,202 [DEBUG] [Thread-6 (handle_client)] ('127.0.0.1', 54870) | cherry | STRING EXISTS | 0.001 ms
+2025-10-28 03:24:52,936 [INFO] [Thread-6 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:24:52,937 [DEBUG] [Thread-6 (handle_client)] ('127.0.0.1', 54870) | grape | STRING EXISTS | 0.002 ms
+2025-10-28 03:24:53,512 [INFO] [Thread-6 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:24:53,513 [DEBUG] [Thread-6 (handle_client)] ('127.0.0.1', 54870) | grape | STRING EXISTS | 0.004 ms
+2025-10-28 03:24:54,934 [INFO] [Thread-6 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:24:54,934 [DEBUG] [Thread-6 (handle_client)] ('127.0.0.1', 54870) | orange | STRING EXISTS | 0.003 ms
+2025-10-28 03:24:56,208 [INFO] [Thread-6 (handle_client)] Connection closed: ('127.0.0.1', 54870)
+2025-10-28 03:29:18,983 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 59264)
+2025-10-28 03:29:18,986 [INFO] [Thread-7 (handle_client)] New connection from ('127.0.0.1', 59264)
+2025-10-28 03:29:18,987 [INFO] [Thread-7 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:18,987 [DEBUG] [Thread-7 (handle_client)] ('127.0.0.1', 59264) | orange | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:19,009 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 59276)
+2025-10-28 03:29:19,010 [INFO] [Thread-8 (handle_client)] New connection from ('127.0.0.1', 59276)
+2025-10-28 03:29:19,011 [INFO] [Thread-8 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,011 [DEBUG] [Thread-8 (handle_client)] ('127.0.0.1', 59276) | banana | STRING EXISTS | 0.001 ms
+2025-10-28 03:29:19,020 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 59292)
+2025-10-28 03:29:19,021 [INFO] [Thread-9 (handle_client)] New connection from ('127.0.0.1', 59292)
+2025-10-28 03:29:19,021 [INFO] [Thread-9 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,022 [DEBUG] [Thread-9 (handle_client)] ('127.0.0.1', 59292) | grape | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:19,031 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 59298)
+2025-10-28 03:29:19,032 [INFO] [Thread-10 (handle_client)] New connection from ('127.0.0.1', 59298)
+2025-10-28 03:29:19,033 [INFO] [Thread-10 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,033 [DEBUG] [Thread-10 (handle_client)] ('127.0.0.1', 59298) | cherry | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:19,042 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 59306)
+2025-10-28 03:29:19,043 [INFO] [Thread-11 (handle_client)] New connection from ('127.0.0.1', 59306)
+2025-10-28 03:29:19,043 [INFO] [Thread-11 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,043 [DEBUG] [Thread-11 (handle_client)] ('127.0.0.1', 59306) | orange | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:19,052 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 59308)
+2025-10-28 03:29:19,053 [INFO] [Thread-12 (handle_client)] New connection from ('127.0.0.1', 59308)
+2025-10-28 03:29:19,053 [INFO] [Thread-12 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,053 [DEBUG] [Thread-12 (handle_client)] ('127.0.0.1', 59308) | apple | STRING EXISTS | 0.001 ms
+2025-10-28 03:29:19,064 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 59322)
+2025-10-28 03:29:19,064 [INFO] [Thread-13 (handle_client)] New connection from ('127.0.0.1', 59322)
+2025-10-28 03:29:19,065 [INFO] [Thread-13 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,065 [DEBUG] [Thread-13 (handle_client)] ('127.0.0.1', 59322) | grape | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:19,076 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 59332)
+2025-10-28 03:29:19,076 [INFO] [Thread-14 (handle_client)] New connection from ('127.0.0.1', 59332)
+2025-10-28 03:29:19,077 [INFO] [Thread-14 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,077 [DEBUG] [Thread-14 (handle_client)] ('127.0.0.1', 59332) | watermelon | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:19,087 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 59346)
+2025-10-28 03:29:19,087 [INFO] [Thread-15 (handle_client)] New connection from ('127.0.0.1', 59346)
+2025-10-28 03:29:19,088 [INFO] [Thread-15 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,088 [DEBUG] [Thread-15 (handle_client)] ('127.0.0.1', 59346) | cherry | STRING EXISTS | 0.001 ms
+2025-10-28 03:29:19,096 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 59348)
+2025-10-28 03:29:19,097 [INFO] [Thread-16 (handle_client)] New connection from ('127.0.0.1', 59348)
+2025-10-28 03:29:19,097 [INFO] [Thread-16 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,097 [DEBUG] [Thread-16 (handle_client)] ('127.0.0.1', 59348) | banana | STRING EXISTS | 0.001 ms
+2025-10-28 03:29:19,659 [INFO] [Thread-15 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,659 [DEBUG] [Thread-15 (handle_client)] ('127.0.0.1', 59346) | mango | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:19,773 [INFO] [Thread-8 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,774 [DEBUG] [Thread-8 (handle_client)] ('127.0.0.1', 59276) | orange | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:19,931 [INFO] [Thread-7 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,932 [DEBUG] [Thread-7 (handle_client)] ('127.0.0.1', 59264) | watermelon | STRING EXISTS | 0.003 ms
+2025-10-28 03:29:19,957 [INFO] [Thread-9 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:19,958 [DEBUG] [Thread-9 (handle_client)] ('127.0.0.1', 59292) | cherry | STRING EXISTS | 0.003 ms
+2025-10-28 03:29:20,094 [INFO] [Thread-13 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,095 [DEBUG] [Thread-13 (handle_client)] ('127.0.0.1', 59322) | grape | STRING EXISTS | 0.001 ms
+2025-10-28 03:29:20,210 [INFO] [Thread-16 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,211 [DEBUG] [Thread-16 (handle_client)] ('127.0.0.1', 59348) | orange | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:20,214 [INFO] [Thread-14 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,214 [DEBUG] [Thread-14 (handle_client)] ('127.0.0.1', 59332) | mango | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:20,224 [INFO] [Thread-12 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,224 [DEBUG] [Thread-12 (handle_client)] ('127.0.0.1', 59308) | grape | STRING EXISTS | 0.001 ms
+2025-10-28 03:29:20,253 [INFO] [Thread-11 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,254 [DEBUG] [Thread-11 (handle_client)] ('127.0.0.1', 59306) | cherry | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:20,372 [INFO] [Thread-10 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,373 [DEBUG] [Thread-10 (handle_client)] ('127.0.0.1', 59298) | orange | STRING EXISTS | 0.003 ms
+2025-10-28 03:29:20,492 [INFO] [Thread-8 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,492 [DEBUG] [Thread-8 (handle_client)] ('127.0.0.1', 59276) | orange | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:20,716 [INFO] [Thread-13 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,716 [DEBUG] [Thread-13 (handle_client)] ('127.0.0.1', 59322) | cherry | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:20,799 [INFO] [Thread-15 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,799 [DEBUG] [Thread-15 (handle_client)] ('127.0.0.1', 59346) | mango | STRING EXISTS | 0.003 ms
+2025-10-28 03:29:20,886 [INFO] [Thread-12 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,887 [DEBUG] [Thread-12 (handle_client)] ('127.0.0.1', 59308) | apple | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:20,921 [INFO] [Thread-10 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,921 [DEBUG] [Thread-10 (handle_client)] ('127.0.0.1', 59298) | watermelon | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:20,938 [INFO] [Thread-7 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:20,938 [DEBUG] [Thread-7 (handle_client)] ('127.0.0.1', 59264) | orange | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:21,046 [INFO] [Thread-11 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:21,047 [DEBUG] [Thread-11 (handle_client)] ('127.0.0.1', 59306) | cherry | STRING EXISTS | 0.003 ms
+2025-10-28 03:29:21,306 [INFO] [Thread-9 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:21,306 [DEBUG] [Thread-9 (handle_client)] ('127.0.0.1', 59292) | apple | STRING EXISTS | 0.003 ms
+2025-10-28 03:29:21,544 [INFO] [Thread-14 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:21,547 [DEBUG] [Thread-14 (handle_client)] ('127.0.0.1', 59332) | cherry | STRING EXISTS | 0.002 ms
+2025-10-28 03:29:21,611 [INFO] [Thread-10 (handle_client)] Connection closed: ('127.0.0.1', 59298)
+2025-10-28 03:29:21,698 [INFO] [Thread-16 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:29:21,699 [DEBUG] [Thread-16 (handle_client)] ('127.0.0.1', 59348) | cherry | STRING EXISTS | 0.003 ms
+2025-10-28 03:29:21,775 [INFO] [Thread-7 (handle_client)] Connection closed: ('127.0.0.1', 59264)
+2025-10-28 03:29:21,789 [INFO] [Thread-12 (handle_client)] Connection closed: ('127.0.0.1', 59308)
+2025-10-28 03:29:21,915 [INFO] [Thread-8 (handle_client)] Connection closed: ('127.0.0.1', 59276)
+2025-10-28 03:29:21,948 [INFO] [Thread-15 (handle_client)] Connection closed: ('127.0.0.1', 59346)
+2025-10-28 03:29:22,065 [INFO] [Thread-14 (handle_client)] Connection closed: ('127.0.0.1', 59332)
+2025-10-28 03:29:22,110 [INFO] [Thread-13 (handle_client)] Connection closed: ('127.0.0.1', 59322)
+2025-10-28 03:29:22,249 [INFO] [Thread-11 (handle_client)] Connection closed: ('127.0.0.1', 59306)
+2025-10-28 03:29:22,739 [INFO] [Thread-16 (handle_client)] Connection closed: ('127.0.0.1', 59348)
+2025-10-28 03:29:22,752 [INFO] [Thread-9 (handle_client)] Connection closed: ('127.0.0.1', 59292)
+2025-10-28 03:56:10,694 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 53508)
+2025-10-28 03:56:10,695 [INFO] [Thread-17 (handle_client)] New connection from ('127.0.0.1', 53508)
+2025-10-28 03:56:10,696 [INFO] [Thread-17 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:10,697 [DEBUG] [Thread-17 (handle_client)] ('127.0.0.1', 53508) | orange | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:10,727 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 53522)
+2025-10-28 03:56:10,728 [INFO] [Thread-18 (handle_client)] New connection from ('127.0.0.1', 53522)
+2025-10-28 03:56:10,733 [INFO] [Thread-18 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:10,733 [DEBUG] [Thread-18 (handle_client)] ('127.0.0.1', 53522) | orange | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:10,751 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 53534)
+2025-10-28 03:56:10,753 [INFO] [Thread-19 (handle_client)] New connection from ('127.0.0.1', 53534)
+2025-10-28 03:56:10,754 [INFO] [Thread-19 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:10,755 [DEBUG] [Thread-19 (handle_client)] ('127.0.0.1', 53534) | apple | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:10,767 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 53538)
+2025-10-28 03:56:10,767 [INFO] [Thread-20 (handle_client)] New connection from ('127.0.0.1', 53538)
+2025-10-28 03:56:10,768 [INFO] [Thread-20 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:10,768 [DEBUG] [Thread-20 (handle_client)] ('127.0.0.1', 53538) | orange | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:10,782 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 53554)
+2025-10-28 03:56:10,783 [INFO] [Thread-21 (handle_client)] New connection from ('127.0.0.1', 53554)
+2025-10-28 03:56:10,784 [INFO] [Thread-21 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:10,784 [DEBUG] [Thread-21 (handle_client)] ('127.0.0.1', 53554) | cherry | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:10,799 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 53562)
+2025-10-28 03:56:10,800 [INFO] [Thread-22 (handle_client)] New connection from ('127.0.0.1', 53562)
+2025-10-28 03:56:10,802 [INFO] [Thread-22 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:10,802 [DEBUG] [Thread-22 (handle_client)] ('127.0.0.1', 53562) | mango | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:10,820 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 53578)
+2025-10-28 03:56:10,821 [INFO] [Thread-23 (handle_client)] New connection from ('127.0.0.1', 53578)
+2025-10-28 03:56:10,822 [INFO] [Thread-23 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:10,822 [DEBUG] [Thread-23 (handle_client)] ('127.0.0.1', 53578) | grape | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:10,838 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 53586)
+2025-10-28 03:56:10,839 [INFO] [Thread-24 (handle_client)] New connection from ('127.0.0.1', 53586)
+2025-10-28 03:56:10,839 [INFO] [Thread-24 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:10,840 [DEBUG] [Thread-24 (handle_client)] ('127.0.0.1', 53586) | watermelon | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:10,861 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 53590)
+2025-10-28 03:56:10,863 [INFO] [Thread-25 (handle_client)] New connection from ('127.0.0.1', 53590)
+2025-10-28 03:56:10,868 [INFO] [Thread-25 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:10,869 [DEBUG] [Thread-25 (handle_client)] ('127.0.0.1', 53590) | apple | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:10,887 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 53602)
+2025-10-28 03:56:10,887 [INFO] [Thread-26 (handle_client)] New connection from ('127.0.0.1', 53602)
+2025-10-28 03:56:10,888 [INFO] [Thread-26 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:10,889 [DEBUG] [Thread-26 (handle_client)] ('127.0.0.1', 53602) | apple | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:11,530 [INFO] [Thread-20 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:11,531 [DEBUG] [Thread-20 (handle_client)] ('127.0.0.1', 53538) | watermelon | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:11,577 [INFO] [Thread-19 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:11,577 [DEBUG] [Thread-19 (handle_client)] ('127.0.0.1', 53534) | orange | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:11,609 [INFO] [Thread-24 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:11,610 [DEBUG] [Thread-24 (handle_client)] ('127.0.0.1', 53586) | cherry | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:11,891 [INFO] [Thread-17 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:11,891 [DEBUG] [Thread-17 (handle_client)] ('127.0.0.1', 53508) | mango | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:11,930 [INFO] [Thread-22 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:11,930 [DEBUG] [Thread-22 (handle_client)] ('127.0.0.1', 53562) | mango | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:11,950 [INFO] [Thread-26 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:11,951 [DEBUG] [Thread-26 (handle_client)] ('127.0.0.1', 53602) | mango | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:11,961 [INFO] [Thread-18 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:11,961 [DEBUG] [Thread-18 (handle_client)] ('127.0.0.1', 53522) | watermelon | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:11,969 [INFO] [Thread-25 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:11,969 [DEBUG] [Thread-25 (handle_client)] ('127.0.0.1', 53590) | mango | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:12,004 [INFO] [Thread-21 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:12,004 [DEBUG] [Thread-21 (handle_client)] ('127.0.0.1', 53554) | watermelon | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:12,151 [INFO] [Thread-23 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:12,151 [DEBUG] [Thread-23 (handle_client)] ('127.0.0.1', 53578) | banana | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:12,374 [INFO] [Thread-24 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:12,374 [DEBUG] [Thread-24 (handle_client)] ('127.0.0.1', 53586) | mango | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:12,560 [INFO] [Thread-21 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:12,560 [DEBUG] [Thread-21 (handle_client)] ('127.0.0.1', 53554) | apple | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:12,751 [INFO] [Thread-25 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:12,752 [DEBUG] [Thread-25 (handle_client)] ('127.0.0.1', 53590) | grape | STRING EXISTS | 0.004 ms
+2025-10-28 03:56:12,863 [INFO] [Thread-26 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:12,863 [DEBUG] [Thread-26 (handle_client)] ('127.0.0.1', 53602) | grape | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:12,882 [INFO] [Thread-19 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:12,883 [DEBUG] [Thread-19 (handle_client)] ('127.0.0.1', 53534) | cherry | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:12,929 [INFO] [Thread-17 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:12,929 [DEBUG] [Thread-17 (handle_client)] ('127.0.0.1', 53508) | cherry | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:12,968 [INFO] [Thread-22 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:12,968 [DEBUG] [Thread-22 (handle_client)] ('127.0.0.1', 53562) | banana | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:13,031 [INFO] [Thread-20 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:13,031 [DEBUG] [Thread-20 (handle_client)] ('127.0.0.1', 53538) | orange | STRING EXISTS | 0.004 ms
+2025-10-28 03:56:13,146 [INFO] [Thread-24 (handle_client)] Connection closed: ('127.0.0.1', 53586)
+2025-10-28 03:56:13,161 [INFO] [Thread-21 (handle_client)] Connection closed: ('127.0.0.1', 53554)
+2025-10-28 03:56:13,334 [INFO] [Thread-18 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:13,335 [DEBUG] [Thread-18 (handle_client)] ('127.0.0.1', 53522) | grape | STRING EXISTS | 0.003 ms
+2025-10-28 03:56:13,348 [INFO] [Thread-23 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 03:56:13,349 [DEBUG] [Thread-23 (handle_client)] ('127.0.0.1', 53578) | banana | STRING EXISTS | 0.002 ms
+2025-10-28 03:56:13,420 [INFO] [Thread-26 (handle_client)] Connection closed: ('127.0.0.1', 53602)
+2025-10-28 03:56:13,506 [INFO] [Thread-17 (handle_client)] Connection closed: ('127.0.0.1', 53508)
+2025-10-28 03:56:13,595 [INFO] [Thread-19 (handle_client)] Connection closed: ('127.0.0.1', 53534)
+2025-10-28 03:56:13,696 [INFO] [Thread-22 (handle_client)] Connection closed: ('127.0.0.1', 53562)
+2025-10-28 03:56:13,796 [INFO] [Thread-25 (handle_client)] Connection closed: ('127.0.0.1', 53590)
+2025-10-28 03:56:14,292 [INFO] [Thread-20 (handle_client)] Connection closed: ('127.0.0.1', 53538)
+2025-10-28 03:56:14,393 [INFO] [Thread-23 (handle_client)] Connection closed: ('127.0.0.1', 53578)
+2025-10-28 03:56:14,452 [INFO] [Thread-18 (handle_client)] Connection closed: ('127.0.0.1', 53522)
+2025-10-28 04:03:45,025 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 35840)
+2025-10-28 04:03:45,025 [INFO] [Thread-27 (handle_client)] New connection from ('127.0.0.1', 35840)
+2025-10-28 04:03:45,037 [INFO] [Thread-27 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,037 [DEBUG] [Thread-27 (handle_client)] ('127.0.0.1', 35840) | orange | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:45,048 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 35854)
+2025-10-28 04:03:45,049 [INFO] [Thread-28 (handle_client)] New connection from ('127.0.0.1', 35854)
+2025-10-28 04:03:45,049 [INFO] [Thread-28 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,050 [DEBUG] [Thread-28 (handle_client)] ('127.0.0.1', 35854) | watermelon | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:45,067 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 35868)
+2025-10-28 04:03:45,067 [INFO] [Thread-29 (handle_client)] New connection from ('127.0.0.1', 35868)
+2025-10-28 04:03:45,069 [INFO] [Thread-29 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,069 [DEBUG] [Thread-29 (handle_client)] ('127.0.0.1', 35868) | cherry | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:45,095 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 35876)
+2025-10-28 04:03:45,096 [INFO] [Thread-30 (handle_client)] New connection from ('127.0.0.1', 35876)
+2025-10-28 04:03:45,101 [INFO] [Thread-30 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,102 [DEBUG] [Thread-30 (handle_client)] ('127.0.0.1', 35876) | apple | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:45,116 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 35880)
+2025-10-28 04:03:45,117 [INFO] [Thread-31 (handle_client)] New connection from ('127.0.0.1', 35880)
+2025-10-28 04:03:45,117 [INFO] [Thread-31 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,118 [DEBUG] [Thread-31 (handle_client)] ('127.0.0.1', 35880) | apple | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:45,133 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 35892)
+2025-10-28 04:03:45,134 [INFO] [Thread-32 (handle_client)] New connection from ('127.0.0.1', 35892)
+2025-10-28 04:03:45,134 [INFO] [Thread-32 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,135 [DEBUG] [Thread-32 (handle_client)] ('127.0.0.1', 35892) | cherry | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:45,154 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 35906)
+2025-10-28 04:03:45,155 [INFO] [Thread-33 (handle_client)] New connection from ('127.0.0.1', 35906)
+2025-10-28 04:03:45,156 [INFO] [Thread-33 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,156 [DEBUG] [Thread-33 (handle_client)] ('127.0.0.1', 35906) | mango | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:45,172 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 35922)
+2025-10-28 04:03:45,172 [INFO] [Thread-34 (handle_client)] New connection from ('127.0.0.1', 35922)
+2025-10-28 04:03:45,173 [INFO] [Thread-34 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,173 [DEBUG] [Thread-34 (handle_client)] ('127.0.0.1', 35922) | apple | STRING EXISTS | 0.001 ms
+2025-10-28 04:03:45,189 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 35932)
+2025-10-28 04:03:45,189 [INFO] [Thread-35 (handle_client)] New connection from ('127.0.0.1', 35932)
+2025-10-28 04:03:45,190 [INFO] [Thread-35 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,190 [DEBUG] [Thread-35 (handle_client)] ('127.0.0.1', 35932) | grape | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:45,206 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 35946)
+2025-10-28 04:03:45,207 [INFO] [Thread-36 (handle_client)] New connection from ('127.0.0.1', 35946)
+2025-10-28 04:03:45,207 [INFO] [Thread-36 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,208 [DEBUG] [Thread-36 (handle_client)] ('127.0.0.1', 35946) | watermelon | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:45,610 [INFO] [Thread-29 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,610 [DEBUG] [Thread-29 (handle_client)] ('127.0.0.1', 35868) | banana | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:45,616 [INFO] [Thread-27 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,616 [DEBUG] [Thread-27 (handle_client)] ('127.0.0.1', 35840) | mango | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:45,644 [INFO] [Thread-30 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,644 [DEBUG] [Thread-30 (handle_client)] ('127.0.0.1', 35876) | orange | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:45,744 [INFO] [Thread-35 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,744 [DEBUG] [Thread-35 (handle_client)] ('127.0.0.1', 35932) | watermelon | STRING EXISTS | 0.004 ms
+2025-10-28 04:03:45,823 [INFO] [Thread-33 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,824 [DEBUG] [Thread-33 (handle_client)] ('127.0.0.1', 35906) | orange | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:45,845 [INFO] [Thread-31 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,845 [DEBUG] [Thread-31 (handle_client)] ('127.0.0.1', 35880) | orange | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:45,874 [INFO] [Thread-28 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:45,875 [DEBUG] [Thread-28 (handle_client)] ('127.0.0.1', 35854) | grape | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:46,132 [INFO] [Thread-27 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,132 [DEBUG] [Thread-27 (handle_client)] ('127.0.0.1', 35840) | watermelon | STRING EXISTS | 0.004 ms
+2025-10-28 04:03:46,196 [INFO] [Thread-29 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,196 [DEBUG] [Thread-29 (handle_client)] ('127.0.0.1', 35868) | apple | STRING EXISTS | 0.002 ms
+2025-10-28 04:03:46,305 [INFO] [Thread-35 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,305 [DEBUG] [Thread-35 (handle_client)] ('127.0.0.1', 35932) | apple | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:46,343 [INFO] [Thread-34 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,343 [DEBUG] [Thread-34 (handle_client)] ('127.0.0.1', 35922) | watermelon | STRING EXISTS | 0.001 ms
+2025-10-28 04:03:46,551 [INFO] [Thread-28 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,551 [DEBUG] [Thread-28 (handle_client)] ('127.0.0.1', 35854) | watermelon | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:46,642 [INFO] [Thread-32 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,643 [DEBUG] [Thread-32 (handle_client)] ('127.0.0.1', 35892) | banana | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:46,692 [INFO] [Thread-36 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,693 [DEBUG] [Thread-36 (handle_client)] ('127.0.0.1', 35946) | mango | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:46,711 [INFO] [Thread-27 (handle_client)] Connection closed: ('127.0.0.1', 35840)
+2025-10-28 04:03:46,749 [INFO] [Thread-31 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,749 [DEBUG] [Thread-31 (handle_client)] ('127.0.0.1', 35880) | mango | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:46,829 [INFO] [Thread-33 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,830 [DEBUG] [Thread-33 (handle_client)] ('127.0.0.1', 35906) | grape | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:46,892 [INFO] [Thread-35 (handle_client)] Connection closed: ('127.0.0.1', 35932)
+2025-10-28 04:03:46,951 [INFO] [Thread-30 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,951 [DEBUG] [Thread-30 (handle_client)] ('127.0.0.1', 35876) | apple | STRING EXISTS | 0.001 ms
+2025-10-28 04:03:46,974 [INFO] [Thread-34 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:46,975 [DEBUG] [Thread-34 (handle_client)] ('127.0.0.1', 35922) | cherry | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:47,294 [INFO] [Thread-29 (handle_client)] Connection closed: ('127.0.0.1', 35868)
+2025-10-28 04:03:47,387 [INFO] [Thread-32 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:47,387 [DEBUG] [Thread-32 (handle_client)] ('127.0.0.1', 35892) | cherry | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:47,474 [INFO] [Thread-28 (handle_client)] Connection closed: ('127.0.0.1', 35854)
+2025-10-28 04:03:47,765 [INFO] [Thread-30 (handle_client)] Connection closed: ('127.0.0.1', 35876)
+2025-10-28 04:03:47,812 [INFO] [Thread-36 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:03:47,812 [DEBUG] [Thread-36 (handle_client)] ('127.0.0.1', 35946) | mango | STRING EXISTS | 0.003 ms
+2025-10-28 04:03:47,827 [INFO] [Thread-33 (handle_client)] Connection closed: ('127.0.0.1', 35906)
+2025-10-28 04:03:48,061 [INFO] [Thread-31 (handle_client)] Connection closed: ('127.0.0.1', 35880)
+2025-10-28 04:03:48,098 [INFO] [Thread-34 (handle_client)] Connection closed: ('127.0.0.1', 35922)
+2025-10-28 04:03:48,746 [INFO] [Thread-36 (handle_client)] Connection closed: ('127.0.0.1', 35946)
+2025-10-28 04:03:48,800 [INFO] [Thread-32 (handle_client)] Connection closed: ('127.0.0.1', 35892)
+2025-10-28 04:03:48,853 [WARNING] [MainThread] [SSL] Failed handshake with ('127.0.0.1', 35962): [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)
+2025-10-28 04:03:48,854 [WARNING] [MainThread] [SSL] Failed handshake with ('127.0.0.1', 35978): [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
+2025-10-28 04:03:48,944 [WARNING] [MainThread] [SSL] Failed handshake with ('127.0.0.1', 35990): [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
+2025-10-28 04:03:48,945 [WARNING] [MainThread] [SSL] Failed handshake with ('127.0.0.1', 35994): [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
+2025-10-28 04:03:48,949 [WARNING] [MainThread] [SSL] Failed handshake with ('127.0.0.1', 36008): [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
+2025-10-28 04:03:48,950 [WARNING] [MainThread] [SSL] Failed handshake with ('127.0.0.1', 36020): [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
+2025-10-28 04:03:48,951 [WARNING] [MainThread] [SSL] Failed handshake with ('127.0.0.1', 36024): [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
+2025-10-28 04:09:31,069 [WARNING] [MainThread] [SSL] Failed handshake with ('127.0.0.1', 48968): [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)
+2025-10-28 04:09:31,095 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 48980)
+2025-10-28 04:09:31,095 [INFO] [Thread-37 (handle_client)] New connection from ('127.0.0.1', 48980)
+2025-10-28 04:09:31,096 [INFO] [Thread-37 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:09:31,096 [DEBUG] [Thread-37 (handle_client)] ('127.0.0.1', 48980) | apple | STRING EXISTS | 0.001 ms
+2025-10-28 04:09:31,136 [INFO] [Thread-37 (handle_client)] Connection closed: ('127.0.0.1', 48980)
+2025-10-28 04:09:31,160 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 48984)
+2025-10-28 04:09:31,160 [INFO] [Thread-38 (handle_client)] New connection from ('127.0.0.1', 48984)
+2025-10-28 04:09:31,161 [INFO] [Thread-38 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:09:31,161 [DEBUG] [Thread-38 (handle_client)] ('127.0.0.1', 48984) | apple | STRING EXISTS | 0.002 ms
+2025-10-28 04:09:31,174 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 48986)
+2025-10-28 04:09:31,174 [INFO] [Thread-39 (handle_client)] New connection from ('127.0.0.1', 48986)
+2025-10-28 04:09:31,175 [INFO] [Thread-39 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:09:31,175 [DEBUG] [Thread-39 (handle_client)] ('127.0.0.1', 48986) | banana | STRING EXISTS | 0.002 ms
+2025-10-28 04:09:31,189 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 48992)
+2025-10-28 04:09:31,189 [INFO] [Thread-40 (handle_client)] New connection from ('127.0.0.1', 48992)
+2025-10-28 04:09:31,190 [INFO] [Thread-40 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:09:31,190 [DEBUG] [Thread-40 (handle_client)] ('127.0.0.1', 48992) | grape | STRING EXISTS | 0.002 ms
+2025-10-28 04:09:31,201 [INFO] [Thread-38 (handle_client)] Connection closed: ('127.0.0.1', 48984)
+2025-10-28 04:09:31,201 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 49004)
+2025-10-28 04:09:31,202 [INFO] [Thread-41 (handle_client)] New connection from ('127.0.0.1', 49004)
+2025-10-28 04:09:31,202 [INFO] [Thread-41 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:09:31,203 [DEBUG] [Thread-41 (handle_client)] ('127.0.0.1', 49004) | mango | STRING EXISTS | 0.002 ms
+2025-10-28 04:09:31,212 [INFO] [MainThread] [SSL] Accepted secure connection from ('127.0.0.1', 49010)
+2025-10-28 04:09:31,212 [INFO] [Thread-42 (handle_client)] New connection from ('127.0.0.1', 49010)
+2025-10-28 04:09:31,213 [INFO] [Thread-42 (handle_client)] Loaded 7 entries from ./data/sample.txt
+2025-10-28 04:09:31,213 [DEBUG] [Thread-42 (handle_client)] ('127.0.0.1', 49010) | orange | STRING EXISTS | 0.003 ms
+2025-10-28 04:09:31,215 [INFO] [Thread-39 (handle_client)] Connection closed: ('127.0.0.1', 48986)
+2025-10-28 04:09:31,230 [INFO] [Thread-40 (handle_client)] Connection closed: ('127.0.0.1', 48992)
+2025-10-28 04:09:31,242 [INFO] [Thread-41 (handle_client)] Connection closed: ('127.0.0.1', 49004)
+2025-10-28 04:09:31,253 [INFO] [Thread-42 (handle_client)] Connection closed: ('127.0.0.1', 49010)
+2025-10-30 09:30:43,592 [INFO] [Thread-2 (handle_client)] Connection closed: ('127.0.0.1', 39032)
+2025-10-30 11:15:31,437 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-10-30 11:15:31,451 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-30 11:15:31,456 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-30 11:15:31,462 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-10-30 11:15:31,545 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-10-30 11:55:44,957 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-10-30 11:55:44,960 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-30 11:55:44,960 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-30 11:55:44,961 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-10-30 11:55:44,971 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-10-31 11:05:07,791 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-10-31 11:05:07,821 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-31 11:05:07,825 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-31 11:05:07,830 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-10-31 11:05:07,889 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-10-31 16:43:10,997 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-10-31 16:43:11,014 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-10-31 16:43:11,018 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-10-31 16:43:11,034 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-10-31 16:43:11,087 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-03 12:07:30,488 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-03 12:07:30,493 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-03 12:07:30,499 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-03 12:07:30,499 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-03 12:07:30,540 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-03 17:38:22,175 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-03 17:38:22,195 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-03 17:38:22,197 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-03 17:38:22,201 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-03 17:38:22,243 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-05 20:25:19,234 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-05 20:25:19,252 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-05 20:25:19,256 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-05 20:25:19,263 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-05 20:25:19,321 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-05 20:31:32,008 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-05 20:31:32,018 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-05 20:31:32,029 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-05 20:31:32,030 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-05 20:31:32,060 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-07 15:32:33,982 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-07 15:32:33,990 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-07 15:32:33,993 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-07 15:32:33,999 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-07 15:32:34,054 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-07 23:06:30,226 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-07 23:06:30,244 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-07 23:06:30,248 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-07 23:06:30,252 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-07 23:06:30,306 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-11 00:04:55,342 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-11 00:04:55,358 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-11 00:04:55,358 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-11 00:04:55,364 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-11 00:04:55,439 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-13 14:50:37,013 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-13 14:50:37,033 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-13 14:50:37,034 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-13 14:50:37,035 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-13 14:50:37,073 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-13 15:07:32,951 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-13 15:07:32,956 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-13 15:07:32,959 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-13 15:07:32,963 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-13 15:07:33,039 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-13 17:23:11,436 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-13 17:23:11,456 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-13 17:23:11,457 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-13 17:23:11,460 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-13 17:23:11,487 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-13 17:36:27,973 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-13 17:36:27,977 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-13 17:36:27,980 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-13 17:36:27,981 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-13 17:36:28,035 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-13 22:56:36,918 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-13 22:56:36,924 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-13 22:56:36,926 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-13 22:56:36,931 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-13 22:56:36,992 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-15 13:06:47,358 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-15 13:06:47,380 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-15 13:06:47,386 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-15 13:06:47,397 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-15 13:06:47,481 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-27 12:53:46,056 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-27 12:53:46,086 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-27 12:53:46,092 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-27 12:53:46,093 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-27 12:53:46,187 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-27 13:12:35,309 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-27 13:12:35,333 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-27 13:12:35,349 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-27 13:12:35,361 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-27 13:12:35,456 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-11-27 14:03:00,556 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-11-27 14:03:00,588 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-11-27 14:03:00,592 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-11-27 14:03:00,593 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-11-27 14:03:00,694 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-01 21:37:00,299 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-01 21:37:00,306 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-01 21:37:00,307 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-01 21:37:00,317 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-01 21:37:00,406 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-02 09:54:41,015 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-02 09:54:41,028 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-02 09:54:41,029 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-02 09:54:41,035 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-02 09:54:41,108 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-02 12:43:19,574 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-02 12:43:19,598 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-02 12:43:19,600 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-02 12:43:19,602 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-02 12:43:19,639 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-02 21:07:43,553 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-02 21:07:43,562 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-02 21:07:43,564 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-02 21:07:43,582 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-02 21:07:43,646 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-03 12:09:33,689 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-03 12:09:33,694 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-03 12:09:33,706 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-03 12:09:33,707 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-03 12:09:33,765 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-03 14:09:25,803 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-03 14:09:25,817 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-03 14:09:25,822 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-03 14:09:25,829 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-03 14:09:25,863 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-03 18:34:13,223 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-03 18:34:13,234 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-03 18:34:13,239 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-03 18:34:13,239 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-03 18:34:13,280 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-04 14:07:53,040 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-04 14:07:53,047 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-04 14:07:53,049 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-04 14:07:53,050 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-04 14:07:53,130 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-04 18:49:04,160 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-04 18:49:04,164 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-04 18:49:04,168 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-04 18:49:04,169 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-04 18:49:04,207 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-10 17:14:14,077 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-10 17:14:14,084 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-10 17:14:14,089 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-10 17:14:14,113 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-10 17:14:14,192 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-10 21:09:22,185 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-10 21:09:22,201 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-10 21:09:22,205 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-10 21:09:22,234 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-10 21:09:22,297 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-10 21:11:53,715 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-10 21:11:53,773 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-10 21:11:53,775 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-10 21:11:53,777 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-10 21:11:53,802 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-13 21:30:39,586 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-13 21:30:39,597 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-13 21:30:39,598 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-13 21:30:39,604 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-13 21:30:39,710 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-14 15:22:07,362 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-14 15:22:07,371 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-14 15:22:07,374 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-14 15:22:07,375 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-14 15:22:07,459 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2025-12-17 16:25:35,553 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2025-12-17 16:25:35,573 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2025-12-17 16:25:35,581 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2025-12-17 16:25:35,582 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2025-12-17 16:25:35,660 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2026-01-01 11:41:34,548 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2026-01-01 11:41:34,562 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2026-01-01 11:41:34,576 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2026-01-01 11:41:34,596 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2026-01-01 11:41:34,694 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2026-01-01 11:44:33,310 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2026-01-01 11:44:33,329 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2026-01-01 11:44:33,330 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2026-01-01 11:44:33,336 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2026-01-01 11:44:33,417 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
+2026-01-19 07:17:14,182 [WARNING] [MainThread] [SSL] Failed handshake with ('127.0.0.1', 54490): [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
+2026-01-19 16:34:45,089 [INFO] [MainThread] === Starting TCP Server (Version 0.5) ===
+2026-01-19 16:34:45,092 [INFO] [MainThread] [CONFIG] Loaded host=127.0.0.1, port=5000, data_file=./data/sample.txt, reread_on_query=True, ssl_enabled=True
+2026-01-19 16:34:45,093 [INFO] [MainThread] Loaded 7 entries from ./data/sample.txt
+2026-01-19 16:34:45,094 [INFO] [MainThread] [LISTENING] TLS Server running on 127.0.0.1:5000
+2026-01-19 16:34:45,123 [INFO] [MainThread] [SSL] Secure context loaded with cert=./ssl/server.crt
